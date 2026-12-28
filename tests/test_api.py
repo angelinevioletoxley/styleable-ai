@@ -46,7 +46,6 @@ def test_outfits():
 def test_wardrobe(tmp_path, monkeypatch):
     monkeypatch.delenv("DATABASE_URL", raising=False)  # never touch Neon from tests
     monkeypatch.setattr(wardrobe, "DB", tmp_path / "t.db")
-    monkeypatch.setattr(wardrobe, "UPLOADS", tmp_path)
     r = c.post("/api/wardrobe", headers=H, data={"name": "Tee", "category": "tops"}, files={"image": ("a.png", PNG)})
     assert r.status_code == 201
     url = f"/api/wardrobe/{r.json()['id']}"

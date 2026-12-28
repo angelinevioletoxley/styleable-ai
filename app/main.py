@@ -20,9 +20,7 @@ app.add_middleware(
 
 STATIC = wardrobe.ROOT / "static"
 STATIC.mkdir(exist_ok=True)
-wardrobe.UPLOADS.mkdir(exist_ok=True)
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
-app.mount("/uploads", StaticFiles(directory=wardrobe.UPLOADS), name="uploads")
 app.include_router(tryon.router)
 app.include_router(wardrobe.router)
 
