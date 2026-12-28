@@ -155,3 +155,17 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# StyleAble AI local data and backups
+backend/uploads/
+backend/data/wardrobe.json
+backend/server-before-upload.js
+backend/server.js.backup
+backend/server.js.before-wardrobe.backup
+
+# Temporary files
+.cd
+
+# Local development backups
+frontend/src/*backup*
+frontend/src/*before-*

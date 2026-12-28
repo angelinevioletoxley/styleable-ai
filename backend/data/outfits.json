@@ -1,0 +1,34 @@
+﻿[
+  {
+    "id": "outfit-001",
+    "name": "Campus Casual",
+    "category": "casual",
+    "description": "A relaxed everyday look for campus.",
+    "occasion": "Daily",
+    "items": ["T-shirt", "Jeans", "Sneakers"]
+  },
+  {
+    "id": "outfit-002",
+    "name": "Smart Presentation",
+    "category": "formal",
+    "description": "A polished look for presentations and meetings.",
+    "occasion": "Work",
+    "items": ["Blazer", "Trousers", "Loafers"]
+  },
+  {
+    "id": "outfit-003",
+    "name": "Eid Classic",
+    "category": "traditional",
+    "description": "An elegant outfit for special celebrations.",
+    "occasion": "Celebration",
+    "items": ["Tunic", "Long Skirt", "Flats"]
+  },
+  {
+    "id": "outfit-004",
+    "name": "Weekend Layers",
+    "category": "casual",
+    "description": "A comfortable layered outfit for weekends.",
+    "occasion": "Weekend",
+    "items": ["Basic Top", "Overshirt", "Jeans"]
+  }
+]
