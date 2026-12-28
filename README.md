@@ -103,5 +103,4 @@ Dockerfile    Deployment
 - ⏳ Live try-on: Clothsy returned 503, no successful result yet
 - ⏳ Deployment and frontend integration
 
-**Limitations:** no login yet, uploaded images are public by URL and stored on local disk, outfit images are placeholders.
 
