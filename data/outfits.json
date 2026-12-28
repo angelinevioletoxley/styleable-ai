@@ -1,0 +1,50 @@
+[
+  {
+    "id": "o1",
+    "title": "Campus Casual",
+    "category": "casual",
+    "description": "White tee, blue jeans, white sneakers",
+    "items": [
+      "White t-shirt",
+      "Blue jeans",
+      "Sneakers"
+    ],
+    "imageUrl": "/static/outfits/o1.png"
+  },
+  {
+    "id": "o2",
+    "title": "Smart Presentation",
+    "category": "formal",
+    "description": "Light shirt, dark trousers, loafers",
+    "items": [
+      "Light shirt",
+      "Dark trousers",
+      "Loafers"
+    ],
+    "imageUrl": "/static/outfits/o2.png"
+  },
+  {
+    "id": "o3",
+    "title": "Eid Classic",
+    "category": "traditional",
+    "description": "Embroidered kurta, trousers, khussa",
+    "items": [
+      "Kurta",
+      "Trousers",
+      "Khussa"
+    ],
+    "imageUrl": "/static/outfits/o3.png"
+  },
+  {
+    "id": "o4",
+    "title": "Weekend Layers",
+    "category": "casual",
+    "description": "Hoodie, denim jacket, joggers",
+    "items": [
+      "Hoodie",
+      "Denim jacket",
+      "Joggers"
+    ],
+    "imageUrl": "/static/outfits/o4.png"
+  }
+]
