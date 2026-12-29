@@ -178,3 +178,4 @@ The Python try-on tests use mocked service responses. They do not establish succ
 Built to explore the intersection of fashion, personalization, and accessible digital wardrobe experiences.
 
 © 2026 StyleAble AI. All rights reserved.
+Hackathon Submission: StyleAble AI MVP — December 2026.
