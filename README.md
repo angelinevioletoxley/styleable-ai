@@ -1,181 +1,77 @@
+StyleAble AI
 
-# StyleAble AI
+Your Wardrobe. Your Imagination. Your Style.
 
-**Your wardrobe. Your imagination. Your style.**
+Turn the clothes you already own into new possibilities.
 
-StyleAble AI is a fashion styling and digital wardrobe MVP designed to help users organize clothing items, explore outfit inspiration, and discover new ways to express their personal style.
+OVERVIEW
 
-Our goal is to make personal styling more accessible through a digital platform that brings wardrobe organization, fashion inspiration, and future AI-powered styling experiences together.
+StyleAble AI is a digital wardrobe and fashion styling platform that helps people organize their clothing, discover outfit combinations, and explore their personal style through one accessible experience.
 
-## Features
+Instead of treating fashion as simply buying more clothes, StyleAble AI focuses on helping users get more value from what they already own.
 
-### 1. Dashboard
+THE PROBLEM
 
-- Fashion-focused dashboard.
-- Personalized style inspiration.
-- Navigation between application workspaces.
+Many people have wardrobes filled with clothing but still struggle with everyday outfit decisions.
 
-### 2. My Wardrobe
+They may forget what they own, overlook clothing combinations, or spend unnecessary time deciding what to wear. As a result, perfectly usable clothing can remain unused while people continue searching for new fashion inspiration.
 
-- Upload clothing images.
-- View saved wardrobe items.
-- Delete clothing items.
-- Local image storage.
+OUR APPROACH
 
-### 3. Outfit Ideas
+StyleAble AI brings wardrobe organization and outfit discovery into one platform.
 
-- Explore curated outfit inspiration.
-- Browse sample fashion recommendations.
-- Discover different styling categories.
+Users can build a digital collection of their clothing, manage wardrobe items, and explore outfit inspiration. This creates a foundation for more personalized and intelligent fashion experiences.
 
-### 4. Virtual Try-On
+CORE PRODUCT FEATURES
 
-- Dedicated virtual try-on workspace.
-- Photo selection interface.
-- Integration architecture under development.
+1. Digital Wardrobe Management
 
-**Current status:** Live Clothsy AI integration has not yet been verified. The frontend currently does not submit uploaded photos to the try-on service.
+Upload, view, and manage clothing items in a centralized digital wardrobe. Make existing clothing easier to organize and rediscover.
 
-## Technology Stack
+2. Outfit Discovery
 
-| Component | Technology |
-|---|---|
-| Frontend | React 19 |
-| Build Tool | Vite |
-| Icons | Lucide React |
-| Primary Backend | Node.js, Express |
-| File Upload | Multer |
-| Additional Backend | Python, FastAPI |
-| Testing | Pytest |
+Explore curated outfit inspiration and styling categories to discover new possibilities for combining clothing.
 
-## Project Architecture
+3. Fashion Dashboard
 
-```text
-styleable-ai/
-├── frontend/
-│   ├── src/
-│   └── package.json
-│
-├── backend/
-│   ├── app/
-│   │   ├── main.py
-│   │   ├── tryon.py
-│   │   └── wardrobe.py
-│   ├── data/
-│   │   └── outfits.json
-│   ├── tests/
-│   ├── server.js
-│   └── requirements.txt
-│
-└── README.md
-```
+Access wardrobe and styling experiences through a centralized, fashion-focused interface.
 
-## Run Locally
+4. Virtual Try-On Workspace
 
-### Requirements
+Explore a dedicated workspace designed for future AI-powered clothing visualization.
 
-- Node.js and npm
-- Python 3.12 (for the optional FastAPI backend)
+TECHNOLOGY & IMPLEMENTATION
 
-### 1. Start the Node.js Backend
+Built with React 19, Vite, Node.js, Express, Python, and FastAPI, StyleAble AI combines a modern frontend with backend services for wardrobe management and additional fashion application capabilities.
 
-Open PowerShell from the project root:
+The MVP has undergone local verification:
 
-```powershell
-cd backend
-npm.cmd install
-npm.cmd start
-```
+- Six Python backend tests passed.
+- Node.js syntax validation passed.
+- Vite production build passed.
+- Backend health check passed.
+- Dashboard and wardrobe workflows manually tested.
 
-The backend runs at:
+WHAT MAKES STYLEABLE AI MEANINGFUL?
 
-`http://localhost:5000`
+Wardrobe-first thinking: Focuses on making existing clothing more useful rather than encouraging unnecessary purchases.
 
-### 2. Start the Frontend
+Accessible styling: Brings wardrobe organization and outfit inspiration into one experience.
 
-Open a second PowerShell window:
+A foundation for personalization: Establishes a product foundation for future AI-powered recommendations and virtual try-on capabilities.
 
-```powershell
-cd C:\Users\Angeline\styleable-ai\frontend
-npm.cmd install
-npm.cmd run dev -- --host 127.0.0.1 --port 5175 --strictPort
-```
+DEVELOPMENT TRANSPARENCY
 
-The frontend runs at:
+The current MVP includes a functional dashboard, local wardrobe management, and an outfit inspiration interface.
 
-`http://localhost:5175`
+Outfit Ideas currently uses sample data. Live Clothsy AI integration for Virtual Try-On has not yet been verified, and the frontend does not currently submit uploaded photographs to the external service.
 
-If the Vite server is already running on port 5175, open the existing frontend instead of starting another instance.
+These capabilities remain part of the future development roadmap.
 
-### 3. Optional FastAPI Backend
+OUR VISION
 
-From the project root:
+We want to make getting dressed a more creative, confident, and intentional experience.
 
-```powershell
-py -3.12 -m venv backend/.venv
-.\backend\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
-.\backend\.venv\Scripts\python.exe -m pip install pytest
-```
+By connecting digital wardrobe management with intelligent fashion discovery, StyleAble AI aims to help people rediscover what they own, explore how to wear it, and express who they are.
 
-Start FastAPI from the project root:
-
-```powershell
-.\backend\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 4000
-```
-
-FastAPI documentation:
-
-`http://localhost:4000/docs`
-
-The FastAPI service is an additional backend implementation. The current React frontend uses the Node.js API on port 5000.
-
-## API Endpoints
-
-The Node.js backend provides:
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/health` | Backend health |
-| GET | `/api/outfits` | List outfits |
-| GET | `/api/outfits/:id` | Get outfit details |
-| GET | `/api/wardrobe` | List wardrobe items |
-| GET | `/api/wardrobe/:id` | Get wardrobe item |
-| POST | `/api/wardrobe` | Upload clothing |
-| DELETE | `/api/wardrobe/:id` | Delete clothing |
-
-## Testing and Verification
-
-The project has undergone the following local checks:
-
-- Python backend: 6 tests passed.
-- Node.js syntax validation: passed.
-- Frontend lint: 0 errors, 1 warning.
-- Vite production build: passed.
-- Node.js backend health check: passed.
-- Manual dashboard and wardrobe checks: performed.
-- Local frontend and backend startup: verified.
-
-The Python try-on tests use mocked service responses. They do not establish successful live Clothsy integration.
-
-## Current Limitations
-
-- Wardrobe data and uploaded images are stored locally.
-- Authentication and multi-user cloud persistence are not implemented.
-- Outfit Ideas currently uses sample data.
-- Live Virtual Try-On integration remains unverified.
-- Production deployment and cloud storage are not yet configured.
-
-## Privacy and Security
-
-- Do not commit `.env` files or API credentials.
-- Uploaded wardrobe images are stored locally by the Node.js backend.
-- Do not upload sensitive personal photographs while the external try-on integration remains unverified.
-
-## Project Status
-
-**StyleAble AI — Hackathon MVP**
-
-Built to explore the intersection of fashion, personalization, and accessible digital wardrobe experiences.
-
-© 2026 StyleAble AI. All rights reserved.
-Hackathon Submission: StyleAble AI MVP — December 2026.
+StyleAble AI — More possibilities from the wardrobe you already have.
