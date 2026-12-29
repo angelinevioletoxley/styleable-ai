@@ -10,22 +10,26 @@ Our goal is to make personal styling more accessible through a digital platform 
 ## Features
 
 ### 1. Dashboard
+
 - Fashion-focused dashboard.
 - Personalized style inspiration.
 - Navigation between application workspaces.
 
 ### 2. My Wardrobe
+
 - Upload clothing images.
 - View saved wardrobe items.
 - Delete clothing items.
 - Local image storage.
 
 ### 3. Outfit Ideas
+
 - Explore curated outfit inspiration.
 - Browse sample fashion recommendations.
 - Discover different styling categories.
 
 ### 4. Virtual Try-On
+
 - Dedicated virtual try-on workspace.
 - Photo selection interface.
 - Integration architecture under development.
