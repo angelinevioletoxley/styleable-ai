@@ -1,10 +1,11 @@
 
-
 # StyleAble AI
 
 **Your wardrobe. Your imagination. Your style.**
 
 StyleAble AI is a fashion styling and digital wardrobe MVP designed to help users organize clothing items, explore outfit inspiration, and discover new ways to express their personal style.
+
+Our goal is to make personal styling more accessible through a digital platform that brings wardrobe organization, fashion inspiration, and future AI-powered styling experiences together.
 
 ## Features
 
@@ -68,12 +69,13 @@ styleable-ai/
 ## Run Locally
 
 ### Requirements
+
 - Node.js and npm
 - Python 3.12 (for the optional FastAPI backend)
 
-### 1. Start the Node.js backend
+### 1. Start the Node.js Backend
 
-Open PowerShell:
+Open PowerShell from the project root:
 
 ```powershell
 cd backend
@@ -81,46 +83,47 @@ npm.cmd install
 npm.cmd start
 ```
 
-Backend:
+The backend runs at:
 
 `http://localhost:5000`
 
-### 2. Start the frontend
+### 2. Start the Frontend
 
-Open another PowerShell window:
+Open a second PowerShell window:
 
 ```powershell
-cd frontend
+cd C:\Users\Angeline\styleable-ai\frontend
 npm.cmd install
 npm.cmd run dev -- --host 127.0.0.1 --port 5175 --strictPort
 ```
 
-Frontend:
+The frontend runs at:
 
 `http://localhost:5175`
 
-### 3. Optional FastAPI backend
+If the Vite server is already running on port 5175, open the existing frontend instead of starting another instance.
+
+### 3. Optional FastAPI Backend
 
 From the project root:
 
 ```powershell
 py -3.12 -m venv backend/.venv
-backend\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
-backend\.venv\Scripts\python.exe -m pip install pytest
+.\backend\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
+.\backend\.venv\Scripts\python.exe -m pip install pytest
 ```
 
-Start FastAPI from the backend directory:
+Start FastAPI from the project root:
 
 ```powershell
-cd backend
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 4000
+.\backend\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 4000
 ```
 
-API documentation:
+FastAPI documentation:
 
 `http://localhost:4000/docs`
 
-The FastAPI service is an additional backend implementation; the current React frontend uses the Node.js API on port 5000.
+The FastAPI service is an additional backend implementation. The current React frontend uses the Node.js API on port 5000.
 
 ## API Endpoints
 
@@ -136,7 +139,7 @@ The Node.js backend provides:
 | POST | `/api/wardrobe` | Upload clothing |
 | DELETE | `/api/wardrobe/:id` | Delete clothing |
 
-## Testing
+## Testing and Verification
 
 The project has undergone the following local checks:
 
@@ -144,7 +147,9 @@ The project has undergone the following local checks:
 - Node.js syntax validation: passed.
 - Frontend lint: 0 errors, 1 warning.
 - Vite production build: passed.
+- Node.js backend health check: passed.
 - Manual dashboard and wardrobe checks: performed.
+- Local frontend and backend startup: verified.
 
 The Python try-on tests use mocked service responses. They do not establish successful live Clothsy integration.
 
@@ -169,4 +174,3 @@ The Python try-on tests use mocked service responses. They do not establish succ
 Built to explore the intersection of fashion, personalization, and accessible digital wardrobe experiences.
 
 © 2026 StyleAble AI. All rights reserved.
-
